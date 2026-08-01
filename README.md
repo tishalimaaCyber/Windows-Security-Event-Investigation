@@ -5,7 +5,7 @@ A cybersecurity case study analyzing Windows Security Event Logs in Splunk to re
 ## Windows Security Log Investigation and Analysis
 
 ### Project Overview
-This project documents an investigation of Windows Security Event Logs ingested into Splunk. The investigation identifies and reconstructs a complete attacker kill chain — from initial brute-force access through privilege escalation, lateral movement, and anti-forensics — while distinguishing malicious activity from a full day of legitimate employee logon activity.
+This project documents an investigation of Windows Security Event Logs ingested into Splunk. The investigation identifies and reconstructs a complete attacker kill chain from initial brute-force access through privilege escalation, lateral movement, and anti-forensics — while distinguishing malicious activity from a full day of legitimate employee logon activity.
 
 ### Investigation Objectives
 The objectives of this investigation were:
